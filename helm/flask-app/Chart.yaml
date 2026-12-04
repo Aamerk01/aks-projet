@@ -1,0 +1,6 @@
+apiVersion: v2
+name: flask-app
+description: Application Flask déployée sur AKS
+type: application
+version: 0.1.0
+appVersion: "v1"
